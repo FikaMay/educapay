@@ -1,0 +1,86 @@
+name: educapay
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.1+4
+
+environment:
+  sdk: ^3.10.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management & DI
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  file_picker: ^8.0.0
+  
+  excel: ^2.1.0
+
+  # Data Class & Immutable
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # Routing
+  go_router: ^13.2.0
+  url_launcher: ^6.2.0
+
+  in_app_purchase: ^3.2.0
+  in_app_purchase_android: ^0.3.0
+
+  # Functional Programming
+  fpdart: ^1.1.0
+
+  pdf: ^3.10.0      # Untuk membuat dokumen PDF
+  printing: ^5.11.0 # Untuk fitur print/share/save PDF
+  # package lainnya...
+  image_picker: ^1.0.7 
+  # Database (Drift + SQLite)
+  drift: ^2.16.0
+  sqlite3_flutter_libs: ^0.5.20
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  dartz: ^0.10.1
+  # Utils
+  logger: ^2.2.0
+  intl: ^0.19.0       # Untuk format Rupiah & Tanggal
+  google_fonts: ^6.1.0 # Untuk font Poppins
+  uuid: ^4.3.3        # Berguna untuk ID unik jika perlu
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # Code Generators (Wajib untuk Stack ini)
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.4.0
+  drift_dev: ^2.16.0
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+
+  # ... dependencies dan dev_dependencies yang sudah ada di atas ...
+
+flutter:
+  uses-material-design: true
